@@ -1,0 +1,183 @@
+﻿<div class="row mb-4">
+  <!-- Score Cards -->
+  <div class="col-md-3">
+    <div class="card text-white bg-success">
+      <div class="card-body">
+        <h5 class="card-title">Total de Tiendas</h5>
+        <p class="card-text display-4" id="totalTiendas">-</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="card text-white bg-info">
+      <div class="card-body">
+        <h5 class="card-title">Calificación Promedio</h5>
+        <p class="card-text display-4" id="promedioCalificacion">-</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="card text-white bg-warning">
+      <div class="card-body">
+        <h5 class="card-title">Ciudades Únicas</h5>
+        <p class="card-text display-4" id="totalCiudades">-</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="card text-white bg-secondary">
+      <div class="card-body">
+        <h5 class="card-title">Mejor Calificación</h5>
+        <p class="card-text display-4" id="mejorCalificacion">-</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mb-4" >
+  <!-- Gráfica de Barras -->
+
+  <!--div class="col-lg-6">
+    <div class="card p-3 mb-4">
+      <h5>Registros por Ciudad (Barras)</h5>
+      <hr>
+      <canvas id="graficaCiudades" ></canvas>
+    </div>
+  </div-->
+
+  <!-- Gráfica de Pie -->
+  <div class="col-lg-4">
+    <div class="card p-3 mb-4" style="height: 360px;">
+      <h5>Distribución por Ciudad (Pastel)</h5>
+      <hr>
+      <canvas id="graficaPieCiudades" ></canvas>
+    </div>
+  </div>
+
+    <!-- Tabla -->
+  <div class="col-lg-8">
+    <div class="card p-3 mb-4">
+      <h5>Listado de Pizzerías</h5>
+      <hr>
+      <table id="tablaDatos" class="table table-dark table-striped nowrap" style="width:100%">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Pizzería</th>
+            <th>Dirección</th>
+            <th>Teléfono</th>
+            <th>Calificación</th>
+            <th>Ciudad</th>
+          </tr>
+        </thead>
+      </table>
+    </div>
+  </div>
+
+
+</div>
+
+
+
+<script>
+$(document).ready(function() {
+
+  // 1. Cargar DataTable
+  $('#tablaDatos').DataTable({
+    ajax: {
+      url: '/api/datos',
+      dataSrc: 'data'  // Porque tu API devuelve { data: [...] }
+    },
+    responsive: true,
+    columns: [
+      { data: 'id' },
+      { data: 'nombrepizeria' },
+      { data: 'direccion' },
+      { data: 'telefono' },
+      { data: 'calificacion' },
+      { data: 'ciudad' }
+    ],
+    language: {
+      url: "https://cdn.datatables.net/plug-ins/1.13.8/i18n/es-MX.json"
+    }
+  });
+
+  // 2. Cargar Score Cards desde /api/stats
+  fetch('/api/stats')
+    .then(res => res.json())
+    .then(data => {
+      if (data.success) {
+        document.getElementById('totalTiendas').innerText = data.total_tiendas;
+        document.getElementById('promedioCalificacion').innerText = data.calificacion_promedio;
+        document.getElementById('totalCiudades').innerText = data.ciudades_unicas;
+        document.getElementById('mejorCalificacion').innerText = data.mejor_calificacion;
+      } else {
+        console.error('Error en stats:', data.error);
+        document.getElementById('totalTiendas').innerText = 'Error';
+        document.getElementById('promedioCalificacion').innerText = 'N/A';
+        document.getElementById('totalCiudades').innerText = 'N/A';
+        document.getElementById('mejorCalificacion').innerText = 'N/A';
+      }
+    })
+    .catch(error => {
+      console.error('Error fetching stats:', error);
+      document.getElementById('totalTiendas').innerText = 'Error';
+      document.getElementById('promedioCalificacion').innerText = 'N/A';
+      document.getElementById('totalCiudades').innerText = 'N/A';
+      document.getElementById('mejorCalificacion').innerText = 'N/A';
+    });
+
+  // 3. Cargar Gráficas desde /api/grafica/ciudades
+  fetch('/api/grafica/ciudades')
+    .then(res => res.json())
+    .then(json => {
+      const labels = json.labels;
+      const data = json.data;
+      
+      // Gráfica de barras
+      /*new Chart(document.getElementById('graficaCiudades'), {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [{
+            label: 'Cantidad de registros',
+            data: data,
+            backgroundColor: '#3ecf8e'
+          }]
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });*/
+      
+      // Gráfica de pie (debajo)
+      new Chart(document.getElementById('graficaPieCiudades'), {
+        type: 'pie',
+        data: {
+          labels: labels,
+          datasets: [{
+            data: data,
+            backgroundColor: [
+              '#3ecf8e', '#ffce56', '#ff6384', '#36a2eb', '#9966ff',
+              '#ff9f40', '#4bc0c0', '#c9cbcf', '#ff6b6b', '#6fbf73',
+              '#ff8c42', '#6a4e9b', '#4c9a8e', '#d45d5d', '#5d8c6b'
+            ],
+          }]
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            legend: { position: 'right' }
+          }
+        }
+      });
+    })
+    .catch(error => {
+      console.error('Error al cargar gráficas:', error);
+    });
+
+});
+</script>

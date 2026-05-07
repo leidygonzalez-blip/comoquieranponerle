@@ -1,0 +1,311 @@
+﻿id,nombrepizeria,direccion,telefono,calificacion,horario,ciudad,nombreup
+1,La Italiana,Av. Reforma 123,5551234567,4.5,14:00-23:00,Ciudad de México,La Italiana CDMX
+2,Pizza del Parque,Blvd. Hidalgo 45,5552345678,4.2,13:00-22:30,Guadalajara,Pizza del Parque GDL
+3,Rebanadas de Oro,Calle Juárez 78,5553456789,4.8,12:00-00:00,Tijuana,Rebanadas de Oro MTY
+4,El Horno de la Abuela,Av. Universidad 321,5554567890,4.0,15:00-23:00,Puebla,El Horno de la Abuela PUE
+5,Pizza y Fuego,Calle 5 de Mayo 12,5555678901,4.6,13:30-22:30,León,Pizza y Fuego LEON
+6,Quattro Formaggi,Blvd. López Mateos 890,5556789012,4.9,14:00-01:00,Querétaro,Quattro Formaggi QRO
+7,Venezia Pizza,Av. Insurgentes 456,5557890123,4.3,12:00-23:30,Toluca,Venezia Pizza TOL
+8,La Masa Perfecta,Calle Morelos 34,5558901234,4.7,13:00-22:00,Tijuana,La Masa Perfecta TIJ
+9,Pizza Cheff,Av. Juárez 567,5559012345,4.4,16:00-00:00,San Luis Potosí,Pizza Cheff SLP
+10,Romana Pizza,Blvd. Centenario 78,5550123456,4.1,14:30-23:30,Mérida,Romana Pizza MER
+11,Di Roma,Av. Vallarta 1501,5551237890,4.9,13:00-00:00,Guadalajara,Di Roma GDL
+12,La Pizza Nostra,Calle Madero 222,5552348901,4.5,12:30-22:30,Tijuana,La Pizza Nostra MTY
+13,Pizza sul Metro,Av. Paseo de la Reforma 115,5553459012,4.7,14:00-23:00,Ciudad de México,Pizza sul Metro CDMX
+14,El Sazón Italiano,Blvd. Díaz Ordaz 400,5554560123,4.2,15:00-00:00,León,El Sazón Italiano LEON
+15,Pizzeria Toscana,Calle 2 Poniente 707,5555671234,4.6,13:00-22:00,Puebla,Pizzeria Toscana PUE
+16,Horno de Leña,Av. Tecnológico 555,5556782345,4.8,12:00-23:30,Querétaro,Horno de Leña QRO
+17,La Porchetta,Blvd. Bellas Artes 320,5557893456,4.4,14:00-22:30,Toluca,La Porchetta TOL
+18,Mamma Mia Pizza,Av. Revolución 1234,5558904567,4.3,13:30-23:30,Tijuana,Mamma Mia Pizza TIJ
+19,Sicilia Pizza,Heroico Colegio Militar 89,5559015678,4.9,12:00-01:00,San Luis Potosí,Sicilia Pizza SLP
+20,Pizza del Abuelo,Calle 59 500,5550126789,4.0,15:00-23:00,Mérida,Pizza del Abuelo MER
+21,Il Forno,Av. Acueducto 234,5551237891,4.7,13:00-00:00,Tijuana,Il Forno MTY
+22,Papa Luigi's,Av. Los Ángeles 678,5552348902,4.5,14:30-23:30,Guadalajara,Papa Luigi's GDL
+23,Crosta y Salsa,Calle República 45,5553459013,4.2,12:00-22:00,Ciudad de México,Crosta y Salsa CDMX
+24,La Fiamma,Blvd. Aeropuerto 102,5554560124,4.8,13:00-00:00,León,La Fiamma LEON
+25,Pizza al Taglio,Av. 16 de Septiembre 888,5555671235,4.4,14:00-23:00,Puebla,Pizza al Taglio PUE
+26,Cuatro Quesos,Calle Hidalgo 333,5556782346,4.6,12:30-22:30,Querétaro,Cuatro Quesos QRO
+27,Venecia Express,Blvd. Miguel de Cervantes 77,5557893457,4.1,15:30-23:30,Toluca,Venecia Express TOL
+28,Pizza y Pasta Roma,Av. Sonora 999,5558904568,4.9,13:00-01:00,Tijuana,Pizza y Pasta Roma TIJ
+29,La Bottega,Alameda 202,5559015679,4.3,14:00-22:00,San Luis Potosí,La Bottega SLP
+30,Pizzeria Yucatán,Calle 47 777,5550126780,4.7,12:00-23:00,Mérida,Pizzeria Yucatán MER
+31,Il Fornaio,Av. Ejército Nacional 234,5551234561,4.5,13:00-00:00,Tijuana,Il Fornaio MTY
+32,Pizza Nova,Blvd. Puerta de Hierro 500,5552345672,4.6,14:00-23:30,Guadalajara,Pizza Nova GDL
+33,La Pizzateca,Calle Durango 15,5553456783,4.4,12:00-22:30,Ciudad de México,La Pizzateca CDMX
+34,Forno Antico,Av. La Luz 98,5554567894,4.8,13:30-23:00,León,Forno Antico LEON
+35,Pizza de la Costa,Calle 7 Oriente 1403,5555678905,4.2,15:00-00:00,Puebla,Pizza de la Costa PUE
+36,Rebanada Maestra,Blvd. Bernardo Quintana 101,5556789016,4.9,12:00-00:00,Querétaro,Rebanada Maestra QRO
+37,La Caprichosa,Av. Morelos 444,5557890127,4.1,14:00-22:00,Toluca,La Caprichosa TOL
+38,Trattoria Pizza,Blvd. Agua Caliente 1234,5558901238,4.7,13:00-00:00,Tijuana,Trattoria Pizza TIJ
+39,Pizzaiolo,Av. Carranza 876,5559012349,4.3,12:30-23:30,San Luis Potosí,Pizzaiolo SLP
+40,La Pala,Parque de la Paz 50,5550123450,4.5,14:00-23:00,Mérida,La Pala MER
+41,Davvero Pizza,Av. Lázaro Cárdenas 1500,5551234563,4.8,13:00-01:00,Tijuana,Davvero Pizza MTY
+42,Solo Masa,Av. Tepeyac 320,5552345674,4.4,12:00-22:30,Guadalajara,Solo Masa GDL
+43,Pizza del Vecchio,Dr. Gálvez 202,5553456785,4.6,14:30-23:30,Ciudad de México,Pizza del Vecchio CDMX
+44,La Rústica,Blvd. Campestre 707,5554567896,4.9,13:00-00:00,León,La Rústica LEON
+45,Nápoli Pizza,Calle 3 Sur 101,5555678907,4.0,15:00-23:00,Puebla,Nápoli Pizza PUE
+46,La Pizza di Mamma,Av. Constituyentes 88,5556789018,4.7,12:00-23:30,Querétaro,La Pizza di Mamma QRO
+47,Fuego y Harina,Calle Independencia 130,5557890129,4.3,14:00-22:30,Toluca,Fuego y Harina TOL
+48,Pizza Especial,Av. Insurgentes 5000,5558901230,4.5,13:30-23:00,Tijuana,Pizza Especial TIJ
+49,L'Italiano Vero,Calle Gutiérrez 430,5559012341,4.8,12:00-00:00,San Luis Potosí,L'Italiano Vero SLP
+50,Pizza y Amor,Calle 60 300,5550123452,4.2,15:30-23:30,Mérida,Pizza y Amor MER
+51,Verace Pizza,Av. Pino Suárez 111,5551234569,4.6,13:00-22:00,Tijuana,Verace Pizza MTY
+52,Pizza del Centro,Av. Chapultepec 202,5552345670,4.9,14:00-00:00,Guadalajara,Pizza del Centro GDL
+53,La Casona Pizza,Calle Frontera 89,5553456781,4.1,12:30-23:30,Ciudad de México,La Casona Pizza CDMX
+54,Forno a Legna,Blvd. Juan Alonso de Torres 445,5554567892,4.7,13:00-23:00,León,Forno a Legna LEON
+55,Pizzería del Sol,Av. Reforma 290,5555678903,4.4,14:00-00:00,Puebla,Pizzería del Sol PUE
+56,La Antica,Av. Corregidora 600,5556789014,4.5,12:00-22:30,Querétaro,La Antica QRO
+57,Il Sogno,Blvd. Isidro Fabela 100,5557890125,4.8,15:00-23:00,Toluca,Il Sogno TOL
+58,Pisa Pizza,Calle Tercera 333,5558901236,4.2,13:00-00:00,Tijuana,Pisa Pizza TIJ
+59,Pizza Romana Express,Av. Venustiano Carranza 200,5559012347,4.6,14:30-23:30,San Luis Potosí,Pizza Romana Express SLP
+60,La Pizzetta,Calle 65 210,5550123458,4.3,12:00-22:00,Mérida,La Pizzetta MER
+61,Al Forno,Av. Lincoln 999,5551234571,4.9,13:30-01:00,Tijuana,Al Forno MTY
+62,Bella Napoli,Av. México 432,5552345682,4.5,14:00-23:30,Guadalajara,Bella Napoli GDL
+63,Crocante Pizza,Calle Tamaulipas 120,5553456793,4.7,12:00-00:00,Ciudad de México,Crocante Pizza CDMX
+64,Pizza Porteña,Blvd. Milenio 800,5554567804,4.2,13:00-22:00,León,Pizza Porteña LEON
+65,La Italianissima,Av. Juárez 400,5555678915,4.8,14:30-23:00,Puebla,La Italianissima PUE
+66,Te Amo Pizza,Calle Río Moctezuma 56,5556789026,4.4,12:00-23:30,Querétaro,Te Amo Pizza QRO
+67,La Pizza del Barrio,Av. López Mateos 150,5557890137,4.6,15:00-00:00,Toluca,La Pizza del Barrio TOL
+68,Via Veneto,Blvd. Sánchez Taboada 2000,5558901248,4.1,13:00-22:30,Tijuana,Via Veneto TIJ
+69,Forneria,Av. Himno Nacional 50,5559012359,4.9,12:30-23:30,San Luis Potosí,Forneria SLP
+70,Pizzoleria,Calle 50 125,5550123460,4.3,14:00-23:00,Mérida,Pizzoleria MER
+71,La Masa Feliz,Av. Revolución 2500,5551234583,4.7,13:00-00:00,Tijuana,La Masa Feliz MTY
+72,Pizza en Leña,Av. Patria 1500,5552345694,4.4,12:00-22:30,Guadalajara,Pizza en Leña GDL
+73,Corazón de Pizza,Calle Xicoténcatl 45,5553456705,4.6,14:00-23:00,Ciudad de México,Corazón de Pizza CDMX
+74,Il Tramonto,Blvd. Morelos 700,5554567816,4.8,13:30-00:00,León,Il Tramonto LEON
+75,La Pizza Dorada,Av. 11 Sur 1101,5555678927,4.1,15:00-23:30,Puebla,La Pizza Dorada PUE
+76,Sabore Pizzeria,Av. Pasteur 800,5556789038,4.5,12:00-22:00,Querétaro,Sabore Pizzeria QRO
+77,Amici Pizza,Calle Nicolás Bravo 222,5557890149,4.9,14:00-01:00,Toluca,Amici Pizza TOL
+78,México Pizza,Av. Internacional 150,5558901250,4.2,13:00-23:00,Tijuana,México Pizza TIJ
+79,Pizzeria del Arco,Calle 60 1111,5559012361,4.7,12:30-22:30,San Luis Potosí,Pizzeria del Arco SLP
+80,La Fogata Italiana,Calle 59 500,5550123472,4.4,15:00-23:00,Mérida,La Fogata Italiana MER
+81,Pizza Oliva,Av. Eugenio Garza Sada 2400,5551234595,4.6,13:00-00:00,Tijuana,Pizza Oliva MTY
+82,Tré Pizzas,Av. Las Rosas 780,5552345606,4.8,14:30-23:30,Guadalajara,Tré Pizzas GDL
+83,Vecchia Pizzeria,Calle Sullivan 19,5553456717,4.3,12:00-22:30,Ciudad de México,Vecchia Pizzeria CDMX
+84,La Pasta y Pizza,Blvd. Adolfo López Mateos 1100,5554567828,4.9,13:00-00:00,León,La Pasta y Pizza LEON
+85,Pizza Caliente,Av. San Francisco 2020,5555678939,4.0,14:00-23:00,Puebla,Pizza Caliente PUE
+86,Ciao Pizza,Av. 5 de Febrero 300,5556789040,4.5,12:00-23:30,Querétaro,Ciao Pizza QRO
+87,La Pizza de Rosa,Callejón del Arco 12,5557890151,4.7,15:30-00:00,Toluca,La Pizza de Rosa TOL
+88,Sbarro's Pizza Local,Av. Revolución 4000,5558901262,4.2,13:00-23:00,Tijuana,Sbarro's Pizza Local TIJ
+89,Oro Nero,Av. Universidad 1200,5559012373,4.4,12:00-22:00,San Luis Potosí,Oro Nero SLP
+90,Pizza Colonial,Calle 61 400,5550123484,4.8,14:00-23:30,Mérida,Pizza Colonial MER
+91,Due Amici,Av. Roble 600,5551234597,4.5,13:30-00:00,Tijuana,Due Amici MTY
+92,La Pizza Di Notte,Av. Obsidiana 180,5552345608,4.6,12:00-22:30,Guadalajara,La Pizza Di Notte GDL
+93,Pizza Fresca,Calle Tijuana 44,5553456719,4.9,14:00-23:00,Ciudad de México,Pizza Fresca CDMX
+94,Original Leña,Blvd. San Juan Bosco 555,5554567820,4.3,13:00-00:00,León,Original Leña LEON
+95,Pizza Oaxaca,Av. 2 Poniente 202,5555678931,4.7,15:00-23:30,Puebla,Pizza Oaxaca PUE
+96,La Fornace,Av. Constitución 500,5556789042,4.1,12:30-22:00,Querétaro,La Fornace QRO
+97,Pizza y Risas,Av. Benito Juárez 100,5557890153,4.4,14:00-01:00,Toluca,Pizza y Risas TOL
+98,Pizzeria Hidalgo,Blvd. Las Américas 2500,5558901264,4.6,13:00-23:00,Tijuana,Pizzeria Hidalgo TIJ
+99,La Masa Crujiente,Av. Salvador Nava 340,5559012375,4.8,12:00-22:30,San Luis Potosí,La Masa Crujiente SLP
+100,Pizza Maya,Paseo Montejo 450,5550123486,4.2,15:00-23:00,Mérida,Pizza Maya MER
+101,Pizza Reggina,Av. Del Valle 111,5551234599,4.7,13:00-00:00,Tijuana,Pizza Reggina MTY
+102,La Pizza del Parque,Av. Vallarta 2300,5552345600,4.5,14:00-23:30,Guadalajara,La Pizza del Parque GDL
+103,Pizzeria Centenario,Calle Coahuila 78,5553456711,4.8,12:30-23:00,Ciudad de México,Pizzeria Centenario CDMX
+104,Más Masa Pizza,Blvd. Paseo de los Niños 320,5554567822,4.4,13:00-22:30,León,Más Masa Pizza LEON
+105,Pizza del Carmen,Av. 14 Oriente 1200,5555678933,4.6,14:00-00:00,Puebla,Pizza del Carmen PUE
+106,La Verace,Av. Tecnológico 200,5556789044,4.9,12:00-23:30,Querétaro,La Verace QRO
+107,Pizza Express Toluca,Av. Sebastián Lerdo de Tejada 400,5557890155,4.1,15:00-23:00,Toluca,Pizza Express Toluca TOL
+108,Rodolfo's Pizza,Blvd. Fundadores 777,5558901266,4.3,13:30-00:00,Tijuana,Rodolfo's Pizza TIJ
+109,Sforno,Av. Himno Nacional 300,5559012377,4.7,12:00-22:00,San Luis Potosí,Sforno SLP
+110,Pizza Yucal,Periférico 500,5550123488,4.5,14:30-23:30,Mérida,Pizza Yucal MER
+111,Settebello,Av. Lázaro Cárdenas 2000,5551234500,4.8,13:00-01:00,Tijuana,Settebello MTY
+112,La Pizza Feliz,Av. Guadalupe 800,5552345611,4.4,12:00-22:30,Guadalajara,La Pizza Feliz GDL
+113,Pizzeria del Ángel,Calle Londres 33,5553456722,4.6,14:00-23:00,Ciudad de México,Pizzeria del Ángel CDMX
+114,El Pequeño Horno,Blvd. Campestre 1200,5554567833,4.9,13:00-00:00,León,El Pequeño Horno LEON
+115,La Pizza Real,Av. De la Reforma 1313,5555678944,4.2,15:00-23:00,Puebla,La Pizza Real PUE
+116,Quattro Stagioni,Av. Pie de la Cuesta 600,5556789055,4.7,12:30-23:30,Querétaro,Quattro Stagioni QRO
+117,La Antica Pizzeria,Calle Allende 150,5557890166,4.3,14:00-22:30,Toluca,La Antica Pizzeria TOL
+118,Tijuana Pizza House,Av. Paseo del Río 2000,5558901277,4.5,13:00-00:00,Tijuana,Tijuana Pizza House TIJ
+119,Pizzeria San Luis,Av. Himno Nacional 1234,5559012388,4.8,12:00-23:00,San Luis Potosí,Pizzeria San Luis SLP
+120,La Pizza Feliz Mérida,Calle 32 450,5550123499,4.0,15:30-23:30,Mérida,La Pizza Feliz Mérida MER
+121,Il Forno Tijuana,Av. Gómez Morín 333,5551234511,4.6,13:00-00:00,Tijuana,Il Forno Tijuana MTY
+122,Pizza La Plaza,Av. Tequila 50,5552345622,4.9,14:00-23:30,Guadalajara,Pizza La Plaza GDL
+123,Bella Pizza CDMX,Calle Sinaloa 88,5553456733,4.4,12:00-22:30,Ciudad de México,Bella Pizza CDMX CDMX
+124,PizzaLeón,Blvd. Juan Alonso de Torres 2000,5554567844,4.7,13:30-00:00,León,PizzaLeón LEON
+125,Don Vito Pizza,Av. 5 Oriente 202,5555678955,4.2,14:00-23:00,Puebla,Don Vito Pizza PUE
+126,Pizza & Co.,Av. Del Sol 400,5556789066,4.5,12:00-22:00,Querétaro,Pizza & Co. QRO
+127,Pizza Tolteca,Av. Paseo Tollocan 900,5557890177,4.8,15:00-00:00,Toluca,Pizza Tolteca TOL
+128,Leo's Pizza,Blvd. Salinas 1500,5558901288,4.3,13:00-23:30,Tijuana,Leo's Pizza TIJ
+129,Pizza Real SLP,Av. Venustiano Carranza 200,5559012399,4.6,12:30-22:30,San Luis Potosí,Pizza Real SLP SLP
+130,Pizza Meridana,Prol. Montejo 100,5550123400,4.4,14:00-23:00,Mérida,Pizza Meridana MER
+131,Di Napoli,Av. Morones Prieto 1500,5551234522,4.7,13:00-01:00,Tijuana,Di Napoli MTY
+132,La Pizza Crocante,Av. Mariano Otero 2222,5552345633,4.5,14:30-23:30,Guadalajara,La Pizza Crocante GDL
+133,Pizzeria Condesa,Av. Tamaulipas 150,5553456744,4.9,12:00-00:00,Ciudad de México,Pizzeria Condesa CDMX
+134,Pizza Mexicana,Blvd. Delta 112,5554567855,4.1,13:00-22:30,León,Pizza Mexicana LEON
+135,La Pizza de Chabela,Av. 2 Sur 1602,5555678966,4.3,14:30-23:30,Puebla,La Pizza de Chabela PUE
+136,Pizzeria Juriquilla,Av. Palma Canaria 345,5556789077,4.8,12:00-23:00,Querétaro,Pizzeria Juriquilla QRO
+137,Pizza Rinconada,Blvd. Miguel Alemán 600,5557890188,4.6,15:00-00:00,Toluca,Pizza Rinconada TOL
+138,El Italiano,Av. Revolución 8000,5558901299,4.2,13:30-23:00,Tijuana,El Italiano TIJ
+139,La Pizzoteca,Av. Industrias 500,5559012300,4.7,12:00-22:00,San Luis Potosí,La Pizzoteca SLP
+140,Pizza del Sureste,Calle 49 789,5550123411,4.5,14:00-23:30,Mérida,Pizza del Sureste MER
+141,Al Taglio MTY,Av. San Pedro 1000,5551234533,4.4,13:00-00:00,Tijuana,Al Taglio MTY MTY
+142,Pizza Tapatía,Av. Niño Obrero 1200,5552345644,4.6,12:00-22:30,Guadalajara,Pizza Tapatía GDL
+143,La Italiana Roma,Calle Medellín 99,5553456755,4.8,14:00-23:00,Ciudad de México,La Italiana Roma CDMX
+144,Forno León,Blvd. José María Morelos 400,5554567866,4.3,13:00-00:00,León,Forno León LEON
+145,Pizza Colonial Puebla,Av. 31 Poniente 502,5555678977,4.9,15:00-23:30,Puebla,Pizza Colonial Puebla PUE
+146,Pizza Candiles,Av. Sierra Gorda 202,5556789088,4.5,12:30-22:30,Querétaro,Pizza Candiles QRO
+147,La Pizza de Lola,Av. Morelos 2500,5557890199,4.7,14:00-01:00,Toluca,La Pizza de Lola TOL
+148,Pizza Otay,Blvd. Bellas Artes 789,5558901200,4.0,13:00-23:00,Tijuana,Pizza Otay TIJ
+149,Pizza Tangamanga,Av. Salvador Nava 2500,5559012311,4.2,12:00-22:30,San Luis Potosí,Pizza Tangamanga SLP
+150,Pizza Habanero,Calle 55 123,5550123422,4.6,15:00-23:00,Mérida,Pizza Habanero MER
+151,Regina Pizzeria,Av. Junco de la Vega 500,5551234544,4.9,13:30-00:00,Tijuana,Regina Pizzeria MTY
+152,Pizza Atemajac,Av. Atemajac 1800,5552345655,4.4,14:00-23:30,Guadalajara,Pizza Atemajac GDL
+153,Pizzeria Polanco,Av. Homero 1400,5553456766,4.7,12:00-23:00,Ciudad de México,Pizzeria Polanco CDMX
+154,Pizza Star León,Blvd. Campestre 2222,5554567877,4.5,13:00-22:30,León,Pizza Star León LEON
+155,La Pizza Angelópolis,Av. 14 Sur 901,5555678988,4.8,14:00-00:00,Puebla,La Pizza Angelópolis PUE
+156,Pizza & Birra,Av. Universidad 500,5556789099,4.3,12:00-23:30,Querétaro,Pizza & Birra QRO
+157,Pizza Metepec,Av. Estado de México 300,5557890100,4.6,15:00-23:00,Toluca,Pizza Metepec TOL
+158,Pizza Latina,Blvd. Díaz Ordaz 5000,5558901211,4.1,13:30-00:00,Tijuana,Pizza Latina TIJ
+159,Pizza Hispano,Av. Himno Nacional 1500,5559012322,4.7,12:00-22:00,San Luis Potosí,Pizza Hispano SLP
+160,Mayab Pizza,Periférico 1000,5550123433,4.4,14:30-23:30,Mérida,Mayab Pizza MER
+161,Pizza e Vino,Av. Vasconcelos 100,5551234555,4.8,13:00-01:00,Tijuana,Pizza e Vino MTY
+162,La Rioja Pizza,Av. Acueducto 900,5552345666,4.6,14:00-23:30,Guadalajara,La Rioja Pizza GDL
+163,Piazza Pizza,Av. Universidad 2000,5553456777,4.5,12:30-23:00,Ciudad de México,Piazza Pizza CDMX
+164,Pizza del Bajío,Blvd. Milenio 1500,5554567888,4.9,13:00-00:00,León,Pizza del Bajío LEON
+165,Il Goloso,Av. 11 Norte 304,5555678999,4.2,15:00-23:30,Puebla,Il Goloso PUE
+166,Pizza Queretana,Av. 5 de Febrero 1500,5556789000,4.7,12:00-22:30,Querétaro,Pizza Queretana QRO
+167,Pizza para Todos,Calle José María Morelos 500,5557890111,4.4,14:00-00:00,Toluca,Pizza para Todos TOL
+168,Rosarito Pizza,Blvd. Popotla 300,5558901222,4.3,13:00-23:00,Tijuana,Rosarito Pizza TIJ
+169,Pizza del Valle,Av. Venustiano Carranza 150,5559012333,4.8,12:00-22:30,San Luis Potosí,Pizza del Valle SLP
+170,La Pizzarra,Altabrisa 200,5550123444,4.6,15:00-23:00,Mérida,La Pizzarra MER
+171,Pizza con Encanto,Av. Constitución 2500,5551234566,4.5,13:30-00:00,Tijuana,Pizza con Encanto MTY
+172,Pizza Providencia,Av. Providencia 777,5552345677,4.9,14:00-23:30,Guadalajara,Pizza Providencia GDL
+173,La Mafia Pizza,Calle Durango 50,5553456788,4.7,12:00-23:00,Ciudad de México,La Mafia Pizza CDMX
+174,Pizza Express León,Blvd. La Luz 1500,5554567899,4.3,13:00-22:30,León,Pizza Express León LEON
+175,Pizza Loma Linda,Av. Loma Linda 600,5555678900,4.6,14:30-23:30,Puebla,Pizza Loma Linda PUE
+176,Pizza Milenio,Av. Pasteur 150,5556789011,4.4,12:00-22:00,Querétaro,Pizza Milenio QRO
+177,Pizza Tlayacapan,Av. León Guzmán 800,5557890122,4.8,15:00-01:00,Toluca,Pizza Tlayacapan TOL
+178,Oktober Pizza,Blvd. Sánchez Taboada 3000,5558901233,4.1,13:00-23:30,Tijuana,Oktober Pizza TIJ
+179,Pizza Real Tangamanga,Av. Salvador Nava 3500,5559012344,4.2,12:30-22:30,San Luis Potosí,Pizza Real Tangamanga SLP
+180,Pizza Colonial Mérida,Calle 59 500,5550123455,4.5,14:00-23:00,Mérida,Pizza Colonial Mérida MER
+181,La Pizza de Don Coco,Av. Revolución 1000,5551234568,4.8,13:00-00:00,Tijuana,La Pizza de Don Coco MTY
+182,Pizza Bugambilias,Av. Bugambilias 234,5552345679,4.7,12:00-22:30,Guadalajara,Pizza Bugambilias GDL
+183,Chilanga Pizza,Av. Patriotismo 600,5553456780,4.6,14:00-23:00,Ciudad de México,Chilanga Pizza CDMX
+184,Pizza Party León,Blvd. Torres Landa 500,5554567891,4.4,13:30-00:00,León,Pizza Party León LEON
+185,La Pizza Italiana Puebla,Av. 25 Poniente 1201,5555678902,4.9,15:00-23:30,Puebla,La Pizza Italiana Puebla PUE
+186,Pizza Avante,Av. Cerro de las Campanas 123,5556789013,4.3,12:00-23:00,Querétaro,Pizza Avante QRO
+187,Pizza Laurel,Av. Hidalgo 1000,5557890124,4.5,14:00-22:30,Toluca,Pizza Laurel TOL
+188,Pizza Playas,Blvd. Playas de Tijuana 1500,5558901235,4.7,13:00-00:00,Tijuana,Pizza Playas TIJ
+189,Pizza Dorada SLP,Av. Himno Nacional 2800,5559012346,4.6,12:00-22:00,San Luis Potosí,Pizza Dorada SLP SLP
+190,Pizza Maya Centro,Calle 57 120,5550123457,4.3,14:30-23:30,Mérida,Pizza Maya Centro MER
+191,San Pietro Pizza,Av. Las Américas 200,5551234579,4.8,13:30-01:00,Tijuana,San Pietro Pizza MTY
+192,Pizza La Normal,Av. Normalistas 500,5552345680,4.5,14:00-23:30,Guadalajara,Pizza La Normal GDL
+193,Pizzeria Juárez,Av. Juárez 3000,5553456791,4.9,12:00-00:00,Ciudad de México,Pizzeria Juárez CDMX
+194,La Pizza Dorada León,Blvd. Paseo de los Niños 2500,5554567802,4.2,13:00-22:30,León,La Pizza Dorada León LEON
+195,Pizza Volcanes,Av. Volcanes 777,5555678913,4.6,14:00-23:00,Puebla,Pizza Volcanes PUE
+196,Pizza El Pueblito,Av. El Pueblito 404,5556789024,4.4,12:30-23:30,Querétaro,Pizza El Pueblito QRO
+197,Pizza Zona Azul,Av. Miguel Hidalgo 600,5557890135,4.7,15:00-00:00,Toluca,Pizza Zona Azul TOL
+198,Pizza Pacífico,Blvd. Agua Caliente 5000,5558901246,4.1,13:00-23:00,Tijuana,Pizza Pacífico TIJ
+199,Pizza Plaza Mayor,Av. Carranza 1300,5559012357,4.8,12:00-22:30,San Luis Potosí,Pizza Plaza Mayor SLP
+200,Pizza del Mayab,Calle 62 456,5550123468,4.4,15:00-23:30,Mérida,Pizza del Mayab MER
+201,Da Franco,Av. Eugenio Garza Sada 1111,5551234580,4.9,13:00-00:00,Tijuana,Da Franco MTY
+202,Pizza Americana,Av. Federalismo 800,5552345691,4.6,14:30-23:30,Guadalajara,Pizza Americana GDL
+203,Pizzeria Narvarte,Av. Universidad 1000,5553456702,4.7,12:00-23:00,Ciudad de México,Pizzeria Narvarte CDMX
+204,Pizza Horno Rojo,Blvd. Campestre 1800,5554567813,4.5,13:00-22:30,León,Pizza Horno Rojo LEON
+205,La Pizza de Allende,Av. Allende 509,5555678924,4.8,14:00-00:00,Puebla,La Pizza de Allende PUE
+206,Pizza Centro Histórico,Av. Corregidora 100,5556789035,4.3,12:00-23:30,Querétaro,Pizza Centro Histórico QRO
+207,Pizza Catedral,Av. Independencia 2000,5557890146,4.6,15:00-23:00,Toluca,Pizza Catedral TOL
+208,Pizza Libertad,Blvd. Libertad 1111,5558901257,4.9,13:30-00:00,Tijuana,Pizza Libertad TIJ
+209,Pizza Industrial,Av. Industrias 2000,5559012368,4.4,12:00-22:00,San Luis Potosí,Pizza Industrial SLP
+210,Pizza Yucatán Express,Calle 45 111,5550123479,4.5,14:00-23:30,Mérida,Pizza Yucatán Express MER
+211,Pizza al Metro MTY,Av. Insurgentes 800,5551234592,4.7,13:00-01:00,Tijuana,Pizza al Metro MTY MTY
+212,Pizza La Normal GDL,Av. Montevideo 500,5552345603,4.8,14:00-22:30,Guadalajara,Pizza La Normal GDL GDL
+213,La Pizza de la Condesa,Av. Álvaro Obregón 234,5553456714,4.6,12:30-23:00,Ciudad de México,La Pizza de la Condesa CDMX
+214,Pizza Terraza,Blvd. Milenio 2500,5554567825,4.4,13:00-00:00,León,Pizza Terraza LEON
+215,Pizza de los Ángeles,Av. 3 Poniente 707,5555678936,4.9,14:30-23:30,Puebla,Pizza de los Ángeles PUE
+216,Pizza Santiago,Av. Santiago de Querétaro 200,5556789047,4.2,12:00-22:30,Querétaro,Pizza Santiago QRO
+217,Pizza los Portales,Av. Bravo 1234,5557890158,4.5,15:00-00:00,Toluca,Pizza los Portales TOL
+218,Pizza Ensenada,Blvd. Reforma 777,5558901269,4.3,13:00-23:00,Tijuana,Pizza Ensenada TIJ
+219,Pizza Las Huertas,Av. Las Huertas 333,5559012370,4.7,12:00-22:30,San Luis Potosí,Pizza Las Huertas SLP
+220,Pizza Palacio,Calle 58 800,5550123481,4.6,14:00-23:00,Mérida,Pizza Palacio MER
+221,Farina Pizza,Av. Chapultepec 1500,5551234594,4.8,13:30-00:00,Tijuana,Farina Pizza MTY
+222,Pizza Providencia GDL,Av. España 111,5552345605,4.5,14:00-23:30,Guadalajara,Pizza Providencia GDL GDL
+223,Pizzeria San Ángel,Av. Revolución 1600,5553456716,4.9,12:00-00:00,Ciudad de México,Pizzeria San Ángel CDMX
+224,Pizza del Arco León,Blvd. Vasco de Quiroga 500,5554567827,4.2,13:00-22:30,León,Pizza del Arco León LEON
+225,Pizza La Noria,Av. Noria 102,5555678938,4.6,14:00-23:00,Puebla,Pizza La Noria PUE
+226,Pizza Bicentenario,Av. 4ta Avenida 150,5556789049,4.4,12:30-23:30,Querétaro,Pizza Bicentenario QRO
+227,Pizza de Don Roque,Av. Pino Suárez 100,5557890160,4.7,15:00-00:00,Toluca,Pizza de Don Roque TOL
+228,Pizza Gato Negro,Blvd. Sánchez Taboada 4500,5558901271,4.1,13:00-23:30,Tijuana,Pizza Gato Negro TIJ
+229,Pizza Plaza de Armas,Av. Universidad 4500,5559012382,4.5,12:00-22:30,San Luis Potosí,Pizza Plaza de Armas SLP
+230,Pizza Hidalgo Mérida,Calle 47 212,5550123493,4.3,15:00-23:00,Mérida,Pizza Hidalgo Mérida MER
+231,La Vía Pizza,Av. San Jerónimo 1200,5551234506,4.7,13:00-01:00,Tijuana,La Vía Pizza MTY
+232,Pizza Oblatos,Av. Oblatos 400,5552345617,4.8,14:30-23:30,Guadalajara,Pizza Oblatos GDL
+233,Pizzeria Tlalpan,Av. Calzada de Tlalpan 2000,5553456728,4.6,12:00-23:00,Ciudad de México,Pizzeria Tlalpan CDMX
+234,Pizza Bosques,Blvd. Campestre 3000,5554567839,4.4,13:00-00:00,León,Pizza Bosques LEON
+235,Pizza Santa Mónica,Av. Santa Mónica 600,5555678940,4.9,14:00-23:30,Puebla,Pizza Santa Mónica PUE
+236,Pizza Zaragoza,Av. Zaragoza 250,5556789051,4.3,12:00-22:00,Querétaro,Pizza Zaragoza QRO
+237,Pizza Tollocan I,Av. Paseo Tollocan 1500,5557890162,4.5,15:00-01:00,Toluca,Pizza Tollocan I TOL
+238,Pizza Mariano,Blvd. Mariano Matamoros 1234,5558901273,4.2,13:30-23:00,Tijuana,Pizza Mariano TIJ
+239,Pizza Eje Vial,Av. Eje Vial 200,5559012384,4.8,12:00-22:30,San Luis Potosí,Pizza Eje Vial SLP
+240,Pizza del Paseo,Paseo Montejo 789,5550123495,4.6,14:00-23:30,Mérida,Pizza del Paseo MER
+241,Pizza 4 Estaciones,Av. Gonzalitos 500,5551234508,4.5,13:30-00:00,Tijuana,Pizza 4 Estaciones MTY
+242,Pizza Experiencia,Av. Moctezuma 1100,5552345619,4.9,14:00-23:30,Guadalajara,Pizza Experiencia GDL
+243,Pizzeria Las Lomas,Av. Paseo de las Palmas 800,5553456730,4.7,12:00-00:00,Ciudad de México,Pizzeria Las Lomas CDMX
+244,Pizza Insurgentes León,Blvd. Insurgentes 900,5554567841,4.3,13:00-22:30,León,Pizza Insurgentes León LEON
+245,Pizza San Manuel,Av. San Manuel 100,5555678952,4.8,14:30-23:00,Puebla,Pizza San Manuel PUE
+246,Pizza Alta Vista,Av. 5 de Mayo 150,5556789063,4.4,12:30-23:30,Querétaro,Pizza Alta Vista QRO
+247,Pizza La Joya,Av. Jesús Reyes Heroles 111,5557890174,4.6,15:00-00:00,Toluca,Pizza La Joya TOL
+248,Pizza Hipódromo,Blvd. Hipódromo 222,5558901285,4.1,13:00-23:00,Tijuana,Pizza Hipódromo TIJ
+249,Pizza Tequis,Av. Tequis 400,5559012396,4.7,12:00-22:00,San Luis Potosí,Pizza Tequis SLP
+250,Pizza del Montejo,Calle 39 500,5550123407,4.5,14:30-23:30,Mérida,Pizza del Montejo MER
+251,Nonna Rosa,Av. Lázaro Cárdenas 3300,5551234510,4.8,13:00-01:00,Tijuana,Nonna Rosa MTY
+252,Pizza Santa Tere,Av. Santa Tere 800,5552345621,4.6,14:00-23:30,Guadalajara,Pizza Santa Tere GDL
+253,Pizzeria Del Valle,Av. Insurgentes Sur 3500,5553456732,4.9,12:30-23:00,Ciudad de México,Pizzeria Del Valle CDMX
+254,Pizza Country,Blvd. Campestre 4000,5554567843,4.4,13:00-00:00,León,Pizza Country LEON
+255,Pizza Cholula,Av. 12 Poniente 306,5555678954,4.7,14:00-23:30,Puebla,Pizza Cholula PUE
+256,Pizza Jurica,Av. Jurica 202,5556789065,4.3,12:00-22:30,Querétaro,Pizza Jurica QRO
+257,Pizza Universidad,Av. Universidad Autónoma 200,5557890176,4.5,15:00-00:00,Toluca,Pizza Universidad TOL
+258,Pizza Ermita,Blvd. Ermita 444,5558901287,4.2,13:30-23:00,Tijuana,Pizza Ermita TIJ
+259,Pizza de la Paz,Av. de la Paz 1000,5559012398,4.6,12:00-22:30,San Luis Potosí,Pizza de la Paz SLP
+260,Pizza Flamboyán,Calle 57 212,5550123409,4.8,14:00-23:00,Mérida,Pizza Flamboyán MER
+261,Marco Polo Pizza,Av. Revolución 3100,5551234522,4.7,13:00-00:00,Tijuana,Marco Polo Pizza MTY
+262,Pizza Ladrón de Guevara,Av. Ladrón de Guevara 1000,5552345633,4.9,14:30-23:30,Guadalajara,Pizza Ladrón de Guevara GDL
+263,Pizzeria Nápoles,Av. Coyoacán 400,5553456744,4.5,12:00-23:00,Ciudad de México,Pizzeria Nápoles CDMX
+264,Pizza León Centro,Blvd. Hidalgo 2000,5554567855,4.8,13:00-22:30,León,Pizza León Centro LEON
+265,Pizza La Paz Puebla,Av. La Paz 100,5555678966,4.4,14:00-23:30,Puebla,Pizza La Paz Puebla PUE
+266,Pizza Alcanfores,Av. Alcanfores 500,5556789077,4.6,12:30-22:30,Querétaro,Pizza Alcanfores QRO
+267,Pizza Metepec II,Av. Metepec 200,5557890188,4.3,15:00-01:00,Toluca,Pizza Metepec II TOL
+268,Pizza Las Palmas,Blvd. Las Palmas 800,5558901299,4.7,13:00-23:00,Tijuana,Pizza Las Palmas TIJ
+269,Pizza El Morro,Av. El Morro 600,5559012300,4.5,12:00-22:00,San Luis Potosí,Pizza El Morro SLP
+270,Pizza Reforma Mérida,Calle 60 900,5550123411,4.2,14:30-23:30,Mérida,Pizza Reforma Mérida MER
+271,Tre Sorelle,Av. Alfonso Reyes 200,5551234524,4.6,13:30-00:00,Tijuana,Tre Sorelle MTY
+272,Pizza Quebrada,Av. Quebrada 700,5552345635,4.8,14:00-23:30,Guadalajara,Pizza Quebrada GDL
+273,Pizzeria Mixcoac,Av. Insurgentes Sur 1500,5553456746,4.9,12:00-00:00,Ciudad de México,Pizzeria Mixcoac CDMX
+274,Pizza Delicias León,Blvd. Delicias 150,5554567857,4.4,13:00-22:30,León,Pizza Delicias León LEON
+275,Pizza Zavaleta,Av. Zavaleta 800,5555678968,4.7,14:30-23:00,Puebla,Pizza Zavaleta PUE
+276,Pizza El Campanario,Av. Campanario 100,5556789079,4.3,12:00-23:30,Querétaro,Pizza El Campanario QRO
+277,Pizza San Mateo,Av. San Mateo 300,5557890190,4.5,15:00-00:00,Toluca,Pizza San Mateo TOL
+278,Pipo's Pizza,Blvd. Fundadores 2000,5558901201,4.8,13:00-23:30,Tijuana,Pipo's Pizza TIJ
+279,Pizza Arboledas,Av. Arboledas 50,5559012312,4.6,12:30-22:30,San Luis Potosí,Pizza Arboledas SLP
+280,Pizza Las Américas,Paseo de las Américas 300,5550123423,4.4,14:00-23:00,Mérida,Pizza Las Américas MER
+281,Casa de Pizza,Av. Río Santa Catarina 400,5551234536,4.7,13:00-01:00,Tijuana,Casa de Pizza MTY
+282,Pizza Chapalita,Av. Chapalita 1500,5552345647,4.9,14:00-23:30,Guadalajara,Pizza Chapalita GDL
+283,Pizzeria Portales,Av. Portales 800,5553456758,4.5,12:00-23:00,Ciudad de México,Pizzeria Portales CDMX
+284,Pizza Los Olivos,Blvd. Los Olivos 333,5554567869,4.6,13:30-00:00,León,Pizza Los Olivos LEON
+285,Pizza Fuentes,Av. Fuentes 700,5555678970,4.8,14:00-23:30,Puebla,Pizza Fuentes PUE
+286,Pizza Paseo Querétaro,Av. Paseo 200,5556789081,4.4,12:00-22:30,Querétaro,Pizza Paseo Querétaro QRO
+287,Pizza La Aurora,Av. Independencia 1500,5557890192,4.7,15:00-00:00,Toluca,Pizza La Aurora TOL
+288,Pizza Otay II,Blvd. Otay 1000,5558901303,4.2,13:30-23:00,Tijuana,Pizza Otay II TIJ
+289,Pizza Soledad,Av. Soledad 400,5559012414,4.3,12:00-22:30,San Luis Potosí,Pizza Soledad SLP
+290,Pizza del Centro Mérida,Calle 50 333,5550123525,4.5,14:30-23:30,Mérida,Pizza del Centro Mérida MER
+291,Da Michele,Av. Paseo de los Leones 1000,5551234548,4.8,13:00-00:00,Tijuana,Da Michele MTY
+292,Pizza Cruz del Sur,Av. Cruz del Sur 500,5552345659,4.6,14:00-23:30,Guadalajara,Pizza Cruz del Sur GDL
+293,Pizzeria Escandón,Av. José Martí 200,5553456760,4.9,12:30-23:00,Ciudad de México,Pizzeria Escandón CDMX
+294,Pizza San Miguel,Blvd. San Miguel 777,5554567871,4.4,13:00-22:30,León,Pizza San Miguel LEON
+295,Pizza Galaxia,Av. Galaxia 150,5555678982,4.7,14:00-23:00,Puebla,Pizza Galaxia PUE
+296,Pizza Quintana,Av. Quintana 600,5556789093,4.3,12:00-23:30,Querétaro,Pizza Quintana QRO
+297,Pizza San Carlos,Av. San Carlos 500,5557890104,4.5,15:00-00:00,Toluca,Pizza San Carlos TOL
+298,Pizza La Sierra,Blvd. Sierra 150,5558901215,4.8,13:00-23:30,Tijuana,Pizza La Sierra TIJ
+299,Pizza Lomas III,Av. Lomas 800,5559012326,4.6,12:00-22:00,San Luis Potosí,Pizza Lomas III SLP
+300,Pizza Del Parque Mérida,Calle 48 100,5550123437,4.4,14:00-23:30,Mérida,Pizza Del Parque Mérida MER
+301,Pizza Bonita,Av. Bonita 888,5551234560,4.7,13:30-00:00,Tijuana,Pizza Bonita MTY
+302,La Pizza Contento,Av. Contento 200,5552345671,4.9,14:30-23:30,Guadalajara,La Pizza Contento GDL
+303,Pizzeria Santa Fe,Av. Santa Fe 100,5553456782,4.6,12:00-00:00,Ciudad de México,Pizzeria Santa Fe CDMX
+304,Pizza Hada,Blvd. Hada 400,5554567893,4.5,13:00-22:30,León,Pizza Hada LEON
+305,Pizza Mágica,Av. Mágica 300,5555678904,4.8,14:00-23:30,Puebla,Pizza Mágica PUE
+306,Pizza Ferrari,Av. Ferrari 200,5556789015,4.3,12:30-22:30,Querétaro,Pizza Ferrari QRO
+307,Pizza Roble,Av. Roble 1100,5557890126,4.4,15:00-01:00,Toluca,Pizza Roble TOL
+308,Pizza Rosarito II,Blvd. Rosarito 2500,5558901237,4.7,13:00-23:00,Tijuana,Pizza Rosarito II TIJ
+309,Pizza Llanura,Av. Llanura 600,5559012348,4.6,12:00-22:30,San Luis Potosí,Pizza Llanura SLP
+310,Pizza Porfirio,Calle 64 789,5550123459,4.5,14:30-23:00,Mérida,Pizza Porfirio MER

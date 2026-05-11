@@ -2,6 +2,8 @@
 from flask import Flask, jsonify, render_template
 import pandas as pd
 import numpy as np
+import requests
+
 
 app = Flask(__name__)
 
@@ -54,6 +56,42 @@ def cargar_dataframe():
 def api_datos():
     df = cargar_dataframe()
     return jsonify({"data": df.to_dict(orient='records')})
+
+#
+SUPABASE_URL = "https://xaexsfqmrrneljygrnqy.supabase.co/rest/v1/pizzas?select=*"
+SUPABASE_KEY = "sb_publishable_qsx7UaJcFxj8qEkaF1uE-g_grB2gU_A"
+
+@app.route('/api/supabase-pizzerias', methods=['GET'])
+def supabase_pizzerias():
+
+    try:
+
+        headers = {
+            "apikey": SUPABASE_KEY,
+            "Authorization": f"Bearer {SUPABASE_KEY}"
+        }
+
+        response = requests.get(
+            SUPABASE_URL,
+            headers=headers
+        )
+
+        data = response.json()
+
+        return jsonify({
+            "success": True,
+            "cantidad": len(data),
+            "data": data
+        })
+
+    except Exception as e:
+
+        return jsonify({
+            "success": False,
+            "error": str(e)
+        }), 500
+
+
 
 # ✅ API para Chart.js (conteo por ciudad)
 @app.route('/api/grafica/ciudades')
